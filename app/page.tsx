@@ -1,5 +1,6 @@
 export default function Home() {
   return (
+    /* Café Tierra hero — v1 */
     <main className="relative min-h-screen overflow-hidden bg-gradient-to-br from-crema via-crema to-terracota/20">
       <div
         aria-hidden="true"
